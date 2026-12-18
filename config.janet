@@ -3,7 +3,6 @@
 (option/set-default "go-indent-width" "4")
 (option/set-default "go-indent-style" "tab")
 (option/set-default "go-comment-prefix" "// ")
-(option/set-default "go-lsp-command" "gopls")
 
 # gopls startup options (JSON): enable semantic tokens, inlay hints,
 # staticcheck, placeholders, and common static analyses.

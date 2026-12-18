@@ -11,7 +11,6 @@
    :entry "main.janet"
    :languages ["go"]
    :extensions {"go" ["go"]}
-   :lsp {"go" {:markers ["go.mod" "go.work"]}}
    :toolchain {:id "go.toolchain"
                :language "go"
                :detect ["go.mod" "go.work"]

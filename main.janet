@@ -11,10 +11,9 @@
 
 (language/setup-plugin
   {:id "go"
-   :formatter {:command "gofmt" :args @[]}
    :task-parser {:id "go-toolchain" :matcher "go"}
    :doctor {:label "Go"
-            :tools ["go" "gopls" "dlv" "goimports" "gofmt" "golangci-lint"]}
+            :tools ["go" "dlv" "goimports" "golangci-lint"]}
    :counterpart {:fn go-counterpart-path
                  :err "Current buffer is not a .go file"}
    :test-at-cursor {:err "No Test/Benchmark function found at or above cursor"}})
@@ -48,3 +47,5 @@
     (task/run "go mod tidy" "go" @["mod" "tidy"])))
 
 (keymap/set "space c m" "go-mod-tidy" :go-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
